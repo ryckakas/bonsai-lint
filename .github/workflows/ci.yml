@@ -48,7 +48,7 @@ jobs:
 
       # An exact release, since each one adds corrections; Dependabot proposes the next one.
       - name: Spelling
-        uses: crate-ci/typos@276087d9a4f06398b3e04825487805e2d7375888 # v1.52.2
+        uses: crate-ci/typos@530a344fe896d73d3051f14d9985d10463c95fba # v1.53.0
 
       # shellcheck is an exact release, like typos, not the image's older one, which an image update
       # could move. actionlint finds it on the PATH and runs it over every `run:` block.
